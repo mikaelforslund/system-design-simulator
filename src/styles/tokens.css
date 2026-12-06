@@ -1,0 +1,26 @@
+/* Design tokens (DESIGN §6 style). */
+:root {
+  --text: #1f1f1f;
+  --muted: #6b6b6b;
+  --line: #8a8a8a;
+  --line-soft: #d9d9d4;
+  --blue: #378add;
+  --blue-fill: #e6f1fb;
+  --green: #3b6d11;
+  --green-fill: #eaf3de;
+  --beige: #f1efe8;
+  --ok: #2e9e5b;
+  --warn: #e8a21a;
+  --bad: #e24b4a;
+  --bad-text: #b3261e;
+  --bg: #fbfaf7;
+  --panel: #ffffff;
+  --focus: #1a5fb4;
+  --radius: 8px;
+  --mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  font-size: 13px;
+  color: var(--text);
+  background: var(--bg);
+  font-variant-numeric: tabular-nums;
+}

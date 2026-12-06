@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 536" width="1520" height="1072" font-family="Helvetica, Arial, sans-serif" font-size="13">
+  <rect width="760" height="536" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8a8a"/></marker>
+  </defs>
+  <text x="24" y="30" font-size="15" font-weight="600" fill="#1f1f1f">Inputs on the left, the live canvas in the centre, details on the right</text>
+
+  <rect x="24" y="48" width="712" height="40" rx="8" fill="#F1EFE8" stroke="#8a8a8a" stroke-width="1.25"/>
+  <text x="380" y="72" text-anchor="middle" fill="#1f1f1f">Control bar: preset, Start, Pause, Step, Stop, speed, simulated clock</text>
+  <rect x="24" y="100" width="712" height="40" rx="8" fill="none" stroke="#8a8a8a" stroke-width="1.25"/>
+  <text x="380" y="124" text-anchor="middle" fill="#1f1f1f">Headline numbers: avg and peak req/s, writes/s, Mbps, storage, success rate</text>
+
+  <rect x="24" y="152" width="170" height="300" rx="8" fill="none" stroke="#8a8a8a" stroke-width="1.25"/>
+  <text x="40" y="176" font-weight="600" fill="#1f1f1f">Global inputs</text>
+  <g font-size="11.5" fill="#6b6b6b">
+    <text x="40" y="204">DAU, requests per user</text>
+    <text x="40" y="224">Read:write ratio</text>
+    <text x="40" y="244">Read and write payload</text>
+    <text x="40" y="264">Peak and burst factors</text>
+    <text x="40" y="284">Retention, copies</text>
+    <text x="40" y="304">Cache hit rate</text>
+    <text x="40" y="324">Target utilisation</text>
+    <text x="40" y="344">Traffic shape</text>
+  </g>
+
+  <rect x="206" y="152" width="350" height="300" rx="8" fill="none" stroke="#8a8a8a" stroke-width="1.25"/>
+  <text x="222" y="176" font-weight="600" fill="#1f1f1f">Canvas: superset diagram</text>
+  <rect x="222" y="196" width="150" height="96" rx="8" fill="#E6F1FB" stroke="#378ADD" stroke-width="2"/>
+  <text x="236" y="218" font-weight="600" fill="#1f1f1f">App services</text>
+  <g font-size="11.5" fill="#1f1f1f">
+    <text x="236" y="240">In: req/s, sparkline</text>
+    <text x="236" y="258">Read vs write bar</text>
+    <text x="236" y="276">Util, memory, p99</text>
+  </g>
+  <rect x="398" y="196" width="142" height="96" rx="8" fill="#FCEBEB" stroke="#E24B4A" stroke-width="2"/>
+  <text x="412" y="218" font-weight="600" fill="#1f1f1f">Replicas</text>
+  <g font-size="11.5" fill="#1f1f1f">
+    <text x="412" y="240">Over capacity</text>
+    <text x="412" y="258">Dropping reads</text>
+    <text x="412" y="276">Has 2, needs 5</text>
+  </g>
+  <path d="M372 244H396" fill="none" stroke="#8a8a8a" stroke-width="1.25" marker-end="url(#a)"/>
+  <g font-size="11.5" fill="#6b6b6b">
+    <text x="222" y="324">Each card: on/off toggle, nodes, capacity</text>
+    <text x="222" y="344">Arrows: animated dots, labelled with req/s</text>
+    <text x="222" y="364">Border colour: green, amber or red health</text>
+    <text x="222" y="384">Queues show depth, oldest age, fill %</text>
+  </g>
+
+  <rect x="568" y="152" width="168" height="300" rx="8" fill="none" stroke="#8a8a8a" stroke-width="1.25"/>
+  <text x="584" y="176" font-weight="600" fill="#1f1f1f">Component drawer</text>
+  <g font-size="11.5" fill="#6b6b6b">
+    <text x="584" y="204">Settings and capacity</text>
+    <text x="584" y="224">60-second sparklines</text>
+    <text x="584" y="244">Formula with values</text>
+    <text x="584" y="264">What, when, the trap</text>
+    <text x="584" y="284">Failure injection</text>
+    <text x="584" y="304">Autoscaling</text>
+  </g>
+
+  <rect x="24" y="464" width="712" height="48" rx="8" fill="#F1EFE8" stroke="#8a8a8a" stroke-width="1.25"/>
+  <text x="380" y="493" text-anchor="middle" fill="#1f1f1f">Insights: bottleneck banner, challenge checks, compare runs</text>
+</svg>

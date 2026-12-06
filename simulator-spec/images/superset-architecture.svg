@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 568" width="1520" height="1136" font-family="Helvetica, Arial, sans-serif" font-size="13">
+  <rect width="760" height="568" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8a8a"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E24B4A"/></marker>
+    <marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E8A21A"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2F7BD8"/></marker>
+  </defs>
+  <text x="24" y="28" font-size="15" font-weight="600" fill="#1f1f1f">Every design is a subset of one architecture</text>
+  <text x="24" y="48" font-size="11.5" fill="#6b6b6b">Canvas cards, default layout. Switched-off cards pass traffic through</text>
+
+  <rect x="40" y="64" width="464" height="40" rx="8" fill="none" stroke="#8a8a8a" stroke-width="1.25"/>
+  <text x="272" y="88" text-anchor="middle" font-weight="600" fill="#1f1f1f">Clients (traffic shape)</text>
+
+  <rect x="24" y="120" width="496" height="428" rx="12" fill="none" stroke="#8a8a8a" stroke-dasharray="4 4"/>
+  <text x="122" y="140" font-size="11.5" fill="#6b6b6b">Our system (scalable)</text>
+
+  <g stroke="#378ADD" stroke-width="1.25" fill="#E6F1FB">
+    <rect x="40" y="150" width="140" height="44" rx="8"/>
+    <rect x="202" y="150" width="140" height="44" rx="8"/>
+    <rect x="364" y="150" width="140" height="44" rx="8"/>
+    <rect x="40" y="226" width="464" height="40" rx="8"/>
+    <rect x="40" y="298" width="140" height="44" rx="8"/>
+    <rect x="202" y="298" width="140" height="44" rx="8"/>
+    <rect x="364" y="298" width="140" height="44" rx="8"/>
+  </g>
+  <g stroke="#3B6D11" stroke-width="1.25" fill="#EAF3DE">
+    <rect x="40" y="374" width="140" height="44" rx="8"/>
+    <rect x="202" y="374" width="140" height="44" rx="8"/>
+    <rect x="364" y="374" width="140" height="44" rx="8"/>
+    <rect x="40" y="438" width="140" height="44" rx="8"/>
+    <rect x="202" y="438" width="140" height="44" rx="8"/>
+    <rect x="364" y="438" width="140" height="44" rx="8"/>
+  </g>
+  <g text-anchor="middle" font-weight="600" fill="#1f1f1f">
+    <text x="110" y="176">CDN</text>
+    <text x="272" y="176">Waiting room</text>
+    <text x="434" y="176">Real-time edge</text>
+    <text x="272" y="250">API gateway: auth, rate limit, shedding</text>
+    <text x="110" y="324">App services</text>
+    <text x="272" y="324">Queue (FIFO)</text>
+    <text x="434" y="324">Workers</text>
+    <text x="110" y="400">Cache</text>
+    <text x="272" y="400">Primary DB</text>
+    <text x="434" y="400">Replicas</text>
+    <text x="110" y="464">Object store</text>
+    <text x="272" y="464">Audit log</text>
+    <text x="434" y="464">Analytics</text>
+  </g>
+  <rect x="40" y="500" width="464" height="32" rx="8" fill="#F1EFE8" stroke="#8a8a8a"/>
+  <text x="272" y="520" text-anchor="middle" font-size="12" fill="#1f1f1f">Observability: metrics, logs, traces from every card</text>
+
+  <text x="548" y="140" font-size="11.5" fill="#6b6b6b">External (fixed limits)</text>
+  <g fill="none" stroke="#8a8a8a" stroke-width="1.25">
+    <rect x="548" y="150" width="188" height="36" rx="8"/>
+    <rect x="548" y="196" width="188" height="36" rx="8"/>
+    <rect x="548" y="242" width="188" height="36" rx="8"/>
+    <rect x="548" y="288" width="188" height="36" rx="8"/>
+    <rect x="548" y="334" width="188" height="36" rx="8"/>
+    <rect x="548" y="380" width="188" height="36" rx="8"/>
+    <rect x="548" y="426" width="188" height="36" rx="8"/>
+  </g>
+  <g text-anchor="middle" fill="#1f1f1f">
+    <text x="642" y="172">Identity provider</text>
+    <text x="642" y="218">Profile data API</text>
+    <text x="642" y="264">Partner API gateway</text>
+    <text x="642" y="310">Push notifications</text>
+    <text x="642" y="356">SMS and email</text>
+    <text x="642" y="402">Payment network</text>
+    <text x="642" y="448">LLM provider</text>
+  </g>
+  <rect x="548" y="494" width="188" height="38" rx="8" fill="#FCEBEB" stroke="#E24B4A" stroke-width="1.5"/>
+  <text x="642" y="518" text-anchor="middle" font-weight="600" fill="#1f1f1f">Rejected (by reason)</text>
+
+  <g fill="none" stroke="#8a8a8a" stroke-width="1.25">
+    <path d="M110 104V148" marker-end="url(#a)"/>
+    <path d="M272 104V148" marker-end="url(#a)"/>
+    <path d="M434 104V148" marker-end="url(#a)"/>
+    <path d="M110 194V224" marker-end="url(#a)"/>
+    <path d="M272 194V224" marker-end="url(#a)"/>
+    <path d="M434 194V224" marker-end="url(#a)"/>
+    <path d="M110 266V296" marker-end="url(#a)"/>
+    <path d="M180 320H200" marker-end="url(#a)"/>
+    <path d="M342 320H362" marker-end="url(#a)"/>
+    <path d="M110 342V372" marker-end="url(#a)"/>
+    <path d="M342 396H362" stroke-dasharray="3 3" marker-end="url(#a)"/>
+    <path d="M504 246H524V168H546" marker-end="url(#a)"/>
+    <path d="M504 320H536"/>
+    <path d="M536 214V444"/>
+    <path d="M536 214H546" marker-end="url(#a)"/>
+    <path d="M536 260H546" marker-end="url(#a)"/>
+    <path d="M536 306H546" marker-end="url(#a)"/>
+    <path d="M536 352H546" marker-end="url(#a)"/>
+    <path d="M536 398H546" marker-end="url(#a)"/>
+    <path d="M536 444H546" marker-end="url(#a)"/>
+  </g>
+  <g fill="none" stroke="#E8A21A" stroke-width="1.75">
+    <path d="M150 342V358H232V372" marker-end="url(#aw)"/>
+    <path d="M384 342V366H312V372" marker-end="url(#aw)"/>
+  </g>
+  <g fill="none" stroke="#2F7BD8" stroke-width="1.75">
+    <path d="M170 342V350H404V372" marker-end="url(#ab)"/>
+    <path d="M464 342V372" marker-end="url(#ab)"/>
+  </g>
+  <path d="M520 513H546" fill="none" stroke="#E24B4A" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#ar)"/>
+  <text x="548" y="546" font-size="10.5" fill="#6b6b6b">Orange: writes. Blue: reads</text>
+  <text x="548" y="558" font-size="10.5" fill="#6b6b6b">Dashed: replication, not a request</text>
+</svg>
