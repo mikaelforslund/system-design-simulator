@@ -16,7 +16,7 @@ export function liveMetricRows(id: ComponentId, m: ComponentMetrics, poolSize: n
   if (m.readRps > 0 || m.writeRps > 0) rows.push(['Reads / writes', `${fmtCompact(m.readRps)}/s reads · ${fmtCompact(m.writeRps)}/s writes`]);
   if (m.mbpsIn > 0 || m.mbpsOut > 0) rows.push(['Bandwidth', `${fmtMbps(m.mbpsIn)} in · ${fmtMbps(m.mbpsOut)} out`]);
   rows.push(['Utilisation', `${fmtPct(m.util)} served · ${fmtPct(m.demandUtil)} demand${m.saturatedBy ? ` (limited by ${SATURATED_BY_TEXT[m.saturatedBy] ?? m.saturatedBy})` : ''}`]);
-  if (MEM_CARDS.has(id) || m.memCapGB > 0) rows.push(['Memory', `${fmtGBv(m.memGB)} of ${fmtGBv(m.memCapGB)}`]);
+  if (MEM_CARDS.has(id) || m.memCapGB > 0) rows.push(['Memory', m.memCapGB > 0 ? `${fmtGBv(m.memGB)} of ${fmtGBv(m.memCapGB)}` : `${fmtGBv(m.memGB)} in use`]);
   if (m.queueDepth !== undefined) rows.push(['Queue', `${fmtCompact(m.queueDepth)} deep · oldest ${fmtMs((m.oldestAgeS ?? 0) * 1000)}`]);
   if (m.fillPct !== undefined) rows.push(['Queue fill', fmtPct(m.fillPct)]);
   if (m.waitS !== undefined) rows.push(['Wait', fmtMs(m.waitS * 1000)]);
